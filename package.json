@@ -1,7 +1,7 @@
 {
   "name": "minibed",
   "version": "1.0.0",
-  "description": "",
+  "description": "A beginner-friendly backend project built using **Node.js** and **Express.js**. This project allows users to view events, register for an event, and view the list of registered participants.",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -13,5 +13,13 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vedasriarepalli-tech/event-registration-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vedasriarepalli-tech/event-registration-system/issues"
+  },
+  "homepage": "https://github.com/vedasriarepalli-tech/event-registration-system#readme"
 }
